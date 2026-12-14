@@ -75,5 +75,5 @@ echo "Checkouts: ${SRC_DIR}"
 echo
 echo "ORCA is not installed by this script. Install it separately (free for academic"
 echo "use) and point openmmqmmm at it, for example:"
-echo "  export OPENMMQMMM_ORCADIR=~/orca_6_1_1"
+echo "  export OPENMMQMMM_ORCADIR=~/opt/orca/7.0.0-cpu"
 echo "ORCATheory and QM/MM need it; the pure-MM functionality does not."

@@ -142,7 +142,7 @@ the `orca` binary and its `orca_*` helper binaries:
 
 1. the `orcadir` argument to {class}`~openmmqmmm.ORCATheory`,
 2. the `OPENMMQMMM_ORCADIR` environment variable, for example
-   `export OPENMMQMMM_ORCADIR=~/orca_6_1_1`,
+   `export OPENMMQMMM_ORCADIR=~/opt/orca/7.0.0-cpu`,
 3. an `orca` binary found on `PATH`.
 
 For parallel ORCA runs (`numcores` > 1) the matching OpenMPI version must also be set up, as
